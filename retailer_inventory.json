@@ -1,0 +1,7 @@
+{
+  "product": "AlphaPortal Smart Cameras",
+  "retail_stock": 57,
+  "reorder_threshold": 10,
+  "reorder_quantity": 50,
+  "cfo_max_unit_price": 100
+}

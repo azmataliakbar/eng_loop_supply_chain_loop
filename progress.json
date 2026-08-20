@@ -1,0 +1,60 @@
+{
+  "status": "DELIVERED",
+  "boy_email": "azmataliakbar@gmail.com",
+  "girl_email": "wahibakiran123@gmail.com",
+  "thread_id": "1a01b1b32f7fc512",
+  "po_number": "PO-1001",
+  "po_quantity": 50,
+  "po_unit_price": 75,
+  "invoice_price": 3750,
+  "human_gate_active": false,
+  "start_time": 1787161067.7893214,
+  "history": [
+    {
+      "timestamp": "2026-08-19 22:37:47",
+      "message_id": "1a01b19c81161f90",
+      "role": "buyer",
+      "type": "PO_INITIATION",
+      "body": "Dear Wahiba Kiran,\n\nAlpha Tech Retail has detected a stock deficit in smart cameras. We would like to formally issue a structured Purchase Order PO-1001 as outlined below:\\n\\n============================================================\nALPHA TECH RETAIL - OFFICIAL PURCHASE ORDER (PO-1001)\n============================================================\nOrder Date: 2026-08-19\nSupplier: Beta Services Group\nShipment Carrier: DHL (Expedited Priority)\n\nITEMS ORDERED:\n------------------------------------------------------------\nItem Description: AlphaPortal Smart Cameras\nQuantity: 50 units\nUnit Cost: $75.00\nTotal Cost: $3,750.00\n------------------------------------------------------------\nAuthorizing Signature: Zia Khan, Purchasing Manager\n============================================================\\n\\nPlease verify your inventory, confirm the DHL shipment, and send us your matching receipt/invoice.\\n\\nBest regards,\nZia Khan\nPurchasing Manager, Alpha Tech Retail"
+    },
+    {
+      "timestamp": "2026-08-19 22:39:18",
+      "message_id": "1a01b19caad3567a",
+      "role": "seller",
+      "type": "DELAY_NOTICE",
+      "body": "Subject: Update on Your AlphaPortal Smart Camera Order (PO-1001) - Priority Arrangement for Alpha Tech Retail\n\nDear Mr. Khan,\n\nThank you for your recent Purchase Order PO-1001 for 50 units of AlphaPortal Smart Cameras. We truly appreciate your continued partnership with Beta Services Group.\n\nWe want to provide you with an immediate update regarding your order. While our immediate warehouse currently holds 15 units of the AlphaPortal Smart Cameras, we understand the importance of fulfilling your complete order promptly.\n\nAs a valued Premier Client, we have proactively arranged for the full 50 units directly from our factory on a priority basis to ensure your order is completed without delay. We are pleased to confirm that the entire quantity of 50 units will be delivered to you by DHL tomorrow.\n\nWe kindly request your acceptance of this priority status and a brief moment for us to process the final invoice, which will reflect the agreed special discounted rate of $75 per unit, totaling $3,750.\n\nWe are committed to ensuring you receive your order swiftly and seamlessly.\n\nBest regards,\n\nWahiba Kiran\nDistribution Manager\nBeta Services Group"
+    },
+    {
+      "timestamp": "2026-08-19 22:40:48",
+      "message_id": "1a01b1b32f7fc512",
+      "role": "seller",
+      "body": "Subject: Update on Your AlphaPortal Smart Camera Order (PO-1001) -\r\nPriority Arrangement for Alpha Tech Retail\r\n\r\nDear Mr. Khan,\r\n\r\nThank you for your recent Purchase Order PO-1001 for 50 units of\r\nAlphaPortal Smart Cameras. We truly appreciate your continued\r\npartnership with Beta Services Group.\r\n\r\nWe want to provide you with an immediate update regarding your order.\r\nWhile our immediate warehouse currently holds 15 units of the\r\nAlphaPortal Smart Cameras, we understand the importance of fulfilling\r\nyour complete order promptly.\r\n\r\nAs a valued Premier Client, we have proactively arranged for the full\r\n50 units directly from our factory on a priority basis to ensure your\r\norder is completed without delay. We are pleased to confirm that the\r\nentire quantity of 50 units will be delivered to you by DHL tomorrow.\r\n\r\nWe kindly request your acceptance of this priority status and a brief\r\nmoment for us to process the final invoice, which will reflect the\r\nagreed special discounted rate of $75 per unit, totaling $3,750.\r\n\r\nWe are committed to ensuring you receive your order swiftly and seamlessly.\r\n\r\nBest regards,\r\n\r\nWahiba Kiran\r\nDistribution Manager\r\nBeta Services Group"
+    },
+    {
+      "timestamp": "2026-08-19 22:40:48",
+      "role": "buyer",
+      "type": "DELAY_RESPONSE",
+      "body": "Subject: RE: Update on Your AlphaPortal Smart Camera Order (PO-1001) - Priority Arrangement for Alpha Tech Retail\n\nDear Wahiba,\n\nThank you for the prompt update regarding our PO-1001. We appreciate you proactively arranging for the full 50 units directly from your factory on a priority basis to ensure our order is completed swiftly.\n\nWe understand and will await the DHL delivery tomorrow.\n\nBest regards,\n\nZia Khan\nPurchasing Manager"
+    },
+    {
+      "timestamp": "2026-08-19 22:41:43",
+      "message_id": "1a01b1c8fc0e3ba2",
+      "role": "seller",
+      "type": "INVOICE_DELIVERY",
+      "body": "Subject: Official Sales Receipt for PO-1001 - AlphaPortal Smart Cameras - Your Order Dispatched!\n\nDear Zia,\n\nWe are pleased to confirm the successful processing and dispatch of your order, PO-1001, for AlphaPortal Smart Cameras.\n\nAs a valued Premier Partner, we ensured your order was prioritized. We are delighted to inform you that our recent factory delivery has arrived, and your full order of 50 units has been picked and packed.\n\nDHL will be delivering your order tomorrow.\n\nPlease find below your official sales receipt:\n\n============================================================\nBETA SERVICES GROUP - OFFICIAL SALES RECEIPT (REC-1001)\n============================================================\nReceipt Date: 2026-08-19\nAssociated PO: PO-1001\nCustomer: Alpha Tech Retail (Premier Partner)\nDelivery Method: DHL (Delivering Tomorrow!)\n\nITEMS DELIVERED & BILLED:\n------------------------------------------------------------\nItem Description: AlphaPortal Smart Cameras\nQuantity: 50 units\nUnit Cost: $75.00\nTotal Billed: $3,750.00\n------------------------------------------------------------\nTransaction Status: PAID & DISPATCHED via DHL\n============================================================\n\nThank you for your continued partnership. We look forward to serving you again soon.\n\nSincerely,\n\nWahiba Kiran\nDistribution Manager\nBeta Services Group"
+    },
+    {
+      "timestamp": "2026-08-19 22:43:12",
+      "message_id": "1a01b1d658dc9c24",
+      "role": "seller",
+      "body": "Subject: Official Sales Receipt for PO-1001 - AlphaPortal Smart\r\nCameras - Your Order Dispatched!\r\n\r\nDear Zia,\r\n\r\nWe are pleased to confirm the successful processing and dispatch of\r\nyour order, PO-1001, for AlphaPortal Smart Cameras.\r\n\r\nAs a valued Premier Partner, we ensured your order was prioritized. We\r\nare delighted to inform you that our recent factory delivery has\r\narrived, and your full order of 50 units has been picked and packed.\r\n\r\nDHL will be delivering your order tomorrow.\r\n\r\nPlease find below your official sales receipt:\r\n\r\n============================================================\r\nBETA SERVICES GROUP - OFFICIAL SALES RECEIPT (REC-1001)\r\n============================================================\r\nReceipt Date: 2026-08-19\r\nAssociated PO: PO-1001\r\nCustomer: Alpha Tech Retail (Premier Partner)\r\nDelivery Method: DHL (Delivering Tomorrow!)\r\n\r\nITEMS DELIVERED & BILLED:\r\n------------------------------------------------------------\r\nItem Description: AlphaPortal Smart Cameras\r\nQuantity: 50 units\r\nUnit Cost: $75.00\r\nTotal Billed: $3,750.00\r\n------------------------------------------------------------\r\nTransaction Status: PAID & DISPATCHED via DHL\r\n============================================================\r\n\r\nThank you for your continued partnership. We look forward to serving\r\nyou again soon.\r\n\r\nSincerely,\r\n\r\nWahiba Kiran\r\nDistribution Manager\r\nBeta Services Group"
+    },
+    {
+      "timestamp": "2026-08-19 22:43:12",
+      "role": "buyer",
+      "type": "INVOICE_APPROVAL_RECEIPT",
+      "body": "Dear Wahiba,\n\nThank you for sending the official sales receipt for PO-1001.\n\nWe have received and verified the receipt details, confirming they match our order. Payment is being released promptly.\n\nWe appreciate the swift dispatch of our AlphaPortal Smart Cameras and look forward to receiving them via DHL tomorrow.\n\nBest regards,\n\nZia Khan\nPurchasing Manager"
+    }
+  ],
+  "last_beat": "2026-08-19 22:43:12"
+}
